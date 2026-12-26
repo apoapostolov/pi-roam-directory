@@ -28,7 +28,6 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
   - [Remote Access & Host Utilities](#remote-access--host-utilities)
   - [Fun & Games](#fun--games)
 - [Requirement notes worth knowing](#requirement-notes-worth-knowing)
-- [Not Pi Roam plugins (excluded after review)](#not-pi-roam-plugins-excluded-after-review)
 - [Verification and freshness](#verification-and-freshness)
 - [Submit a plugin](#submit-a-plugin)
 
@@ -36,7 +35,7 @@ A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Eare
 
 A **Pi Roam plugin** is a folder with a `plugin.json` manifest (schema `https://pi.dev/schemas/pi-roam-plugin.schema.json`; fields `name`, `version`, `title`, `description`, optional `icon` and `requires`) plus `plugin.ts` and optional `server.ts`, `worker.ts` and `web.tsx` facets. It imports only from `@earendil-works/pi-roam/v1*`. Plugin names are dot-separated; `pi.` and `earendil.` prefixes are reserved for built-ins and Earendil.
 
-A **Pi CLI extension** (`pi.extensions`, `ExtensionAPI`, `@earendil-works/pi-coding-agent`) is a different system and does **not** load in Pi Roam. Several projects with "roam" in the name are Pi CLI extensions, Roam Research plugins, or unrelated applications; see [Not Pi Roam plugins](#not-pi-roam-plugins-excluded-after-review). A Pi CLI extension can be wrapped by a Pi Roam plugin, as `fu5ha.web-access` does for `pi-web-access`.
+A **Pi CLI extension** (`pi.extensions`, `ExtensionAPI`, `@earendil-works/pi-coding-agent`) is a different system and does **not** load in Pi Roam. A Pi CLI extension can be wrapped by a Pi Roam plugin, as `fu5ha.web-access` does for `pi-web-access`.
 
 ## Installing a plugin
 
@@ -719,17 +718,6 @@ _2 plugins_
 - **OS-specific and companion apps:** `rolandk.notifications` is macOS-only and requires `./macos/install.sh` before adding the `plugin` folder. `ram4.mobile` is the server plugin for the companion iOS/Android client in the same repo. `clickpm.odin` bridges to the separate native Pi Roam Remastered shell and needs a build with submodules. `rolandkakonyi.browser` needs Chromium installed via Playwright.
 - **Install string caveats from source READMEs:** `rolandkakonyi/pi-roam-browser` still tells users to add `git:github.com/rolandkakonyi/pi-browser@main` although the repository is `pi-roam-browser`; the catalog uses the repository name and flags the discrepancy. `badlogic/pi-build-your-pi` is marked a prototype and is installed by placing the folder in a Pi plugin folder. `badlogic/pi-gamelab` originated in Mario Zechner's personal plugin root. `nicabarnimble/pi-roam-datastar` is a developer example loaded manually and opened under `/x/nicabar.datastar/...`. `posvdm.web-search` is published on npm as `pi-roam-web-search` and returns an error when the current model provider has no built-in search tool. `narumiruna.*` manifests are still versioned `0.0.0`. `moor84/pi-roam-linear` is installed in place with `pi-roam plugin install "$PWD"` from inside the clone.
 - **Prototypes and samples:** `demo.build`, `nicabar.datastar`, `nicabar.otel`, `jalco.ask`, `jalco.pierre`, `cliproxyapi` (from personal dotfiles) and the early pilots `tavon.remote-session`, `local.linear` and `narumiruna.*` are early, experimental or example-grade plugins rather than polished products.
-
-## Not Pi Roam plugins (excluded after review)
-
-The following were checked and excluded from the catalog:
-
-- **Pi CLI extensions with "roam" in the name:** `avnsiva/pi-roam-hooks` (README title `pi-roam-code`, created June 2026 for roam-code.com hooks) and `alexandrokev/pi-roaming-memory` (Obsidian-backed Pi CLI memory). Most other Pi CLI extensions (`pi-subagents`, `pi-web-access`, `pi-autoresearch`, Zed Delta, `pi-usage-limits`, `pi-optchat`, `pi-telegram`, etc.) target the Pi coding agent CLI, not Pi Roam, and are not listed.
-- **Roam Research and unrelated "roam" projects:** `404KSG/input-agent-bridge` and `balOS/roam-stuf` (Roam Research plugins), `KjetilTeigen/PiRoam` (WLAN Pi Wi-Fi roaming tool), `WebMaestroFr/rpi-roam-webapp`, `roam-agent/*` (unrelated Roam Electron agent), `danielyaren/agent-roam`, `dhvanipa/roam-agent`, `frankxiaofei/roamshift`, `brefledev/roam-sweet-roam`, `AliSaleemHasan/Roam`, `@roam-agent/roam` (CLI override), `jasonjckn/pks-app` (Obsidian Roam-style vault).
-- **Magpie agent plugins:** `Caho1/magpie-agent-pi-roam`, `elonnzhang/magpie-pi-to-roam`, `SivanCola/magpie-agent-pi-roam-plus`, `liuweifeng/magpie-agent-pi-roam` and other `magpie-*` repos are Magpie-side sync/agent plugins, not Pi Roam plugins. (`Caismis/pi-roam-magpie` and `PosvdM/pi-endpoints` are real Pi Roam plugins and are included; `pi-endpoints` is also Pi CLI compatible.)
-- **Packaging, containers, clients and servers without manifests:** `grigio/pi-roam-sandbox` (Docker/Podman local container setup, no `plugin.json`), `forge-z/pi-roam-docker` (packaging), `AodhanHayter/pi-roam-nix` (Nix flake), `bobrossthepainter/pi-roam-k8s` (images and Helm chart), `andornaut/pi-workspace` (workspace/coordination kit without plugin manifests), `astahmer/NOTREcode` (alternative Pi Roam-style client built from scratch), `dontpanicv/openradius` (server, no manifest) and `enkelm/rex-pi-roam` (client, no manifest).
-- **Forks, vendored copies and authoring tools:** `qybaihe/mu` (separate Pi-derived agent with a copied `apps/p4` plugin tree) and `Ogekuri/PI-useReq` (vendored pi.dev source). `jbly-dev/pi-roam-plugins` was previously listed here as an authoring skill, but now contains two verified plugin manifests (`roam.fast` 0.1.0 and `roam.workspaces` 0.6.0) and is cataloged above; `rolandkakonyi/pi-roam-remote-sessions` was previously LICENSE only and now contains a verified `rolandkakonyi.remotes` manifest and is cataloged above.
-- **Empty, unreleased or discontinued:** `fallow-rs/fallow-roam` (has a `fallow.commons` v0.1.0 manifest, but its README says phase 1, not released, and it depends on an unreleased Fallow change, PR 7200 `contract_deltas`; not installable at check time), `souliane/teatree` (discontinued; follow-up `souliane/pi-roam-factory` is not public), `modem-dev/hunk` (Ben Vinegar showed a WIP hunk plugin on X, but no Pi Roam `plugin.json` in the public repo at check time), `bentlegen`/`bentlegen/hunk` (404; actual repo is `modem-dev/hunk`).
 
 ## Verification and freshness
 
