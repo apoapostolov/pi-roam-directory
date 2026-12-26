@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (945 community Pi Roam plugins across 413 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (949 community Pi Roam plugins across 414 public repositories and packages)
 
 ## Contents
 
@@ -51,7 +51,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-945 verified community plugins across 413 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+949 verified community plugins across 414 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 ### Approvals, Secrets & Sign-in
 
@@ -94,7 +94,7 @@ _32 plugins_
 
 ### Sandboxes & Machines
 
-_29 plugins_
+_30 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -110,6 +110,7 @@ _29 plugins_
 | **[Fly Sprite for Pi Roam](https://github.com/superfly/pi-roam-sprites)** `fly.sprites`<br>v0.6.0 | Run Pi Roam sessions on persistent Fly.io Sprites with checkpoint save, restore and fork from machine settings. | [fly.io](https://github.com/superfly) | `pi-roam plugin install git:github.com/superfly/pi-roam-sprites` | [GitHub](https://github.com/superfly/pi-roam-sprites) · [Demo](https://sprites.dev) |
 | **[Gondolin machines](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/gondolin-machine)** `gondolin.machine`<br>v0.1.0 | Local Gondolin virtual machines for Pi Roam sessions. | [uesyn](https://github.com/uesyn) | `pi-roam plugin install "$PWD/home-manager/pi-roam/plugins/gondolin-machine"  # from clone` | [GitHub](https://github.com/uesyn/dotfiles/tree/main/home-manager/pi-roam/plugins/gondolin-machine) |
 | **[Gondolin sandboxes](https://github.com/badlogic/pi-roam-gondolin)** `badlogic.gondolin`<br>v0.1.0 | Gondolin sandboxes as machines: sessions' agents work inside a local Linux micro-VM, with the folders and network hosts you allow. | [Mario Zechner](https://github.com/badlogic) | `pi-roam plugin install https://github.com/badlogic/pi-roam-gondolin` | [GitHub](https://github.com/badlogic/pi-roam-gondolin) |
+| **[Hydra](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra)** `rcarmo.hydra`<br>v0.1.0 | Connect Linux machines to Pi Roam over Iroh with a single-use installation command. | [Rui Carmo](https://github.com/rcarmo) | `pi-roam plugin install "$PWD/plugins/hydra"  # from clone` | [GitHub](https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra) |
 | **[Incus instances](https://github.com/frostyard/roam-incus)** `bjk.incus`<br>v0.2.0 | Incus containers and virtual machines as machines. | [Frostyard](https://github.com/frostyard) | `pi-roam plugin install git:github.com/frostyard/roam-incus` | [GitHub](https://github.com/frostyard/roam-incus) |
 | **[Instabox](https://github.com/thelaggingway/pi-roam-plugins/tree/main/instabox-ui)** `instabox-ui`<br>v0.1.0 | Manage InstaBox machines, files, ports and snapshots through the signed-in host CLI. Cloud usage can cost money. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/instabox-ui) |
 | **[InstaBox Fleet](https://github.com/thelaggingway/pi-roam-plugins/tree/main/fleet-instabox)** `fleet.instabox`<br>v0.1.0 | Run Pi sessions on InstaBox VMs and see linked threads and leases. Requires an InstaBox account and SSH access. VM usage can incur charges. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/fleet-instabox) |
@@ -264,7 +265,7 @@ _46 plugins_
 
 ### Editors, Terminals & Dev Tools
 
-_54 plugins_
+_55 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -301,6 +302,7 @@ _54 plugins_
 | **[micro:bit](https://github.com/mitsuhiko/pi-bbc-micro)** `mitsuhiko.microbit`<br>v0.1.0 | Develop for a BBC micro:bit v2 with agents: push MicroPython and Rust programs, shared live console, crash reports and debugging. | [Armin Ronacher](https://github.com/mitsuhiko) | `pi-roam plugin install https://github.com/mitsuhiko/pi-bbc-micro` | [GitHub](https://github.com/mitsuhiko/pi-bbc-micro) |
 | **[Micromanager](https://github.com/zkamiyama/pi-micromanager/tree/main/roam)** `micromanager.studio`<br>v1.2.1 | Review agent workflows, inspect QC results and manage local Git decisions as the Studio owner. | [zkamiyama](https://github.com/zkamiyama) | `pi-roam plugin install <checkout>/roam` | [GitHub](https://github.com/zkamiyama/pi-micromanager/tree/main/roam) |
 | **[Neovim](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/neovim)** `jl.neovim`<br>v0.1.2 | A real Neovim in a pane beside the chat, with its own built-in configuration: a file viewer you edit like text, a fuzzy finder, and colours that follow the page. One Neovim per project folder, which keeps running while you reload or update Pi. Needs Neovim 0.13 or newer on the machine the session works on. | [LJimmy9](https://github.com/LJimmy9) | `pi-roam plugin install https://github.com/LJimmy9/agent-extensions` | [GitHub](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/neovim) |
+| **[Neovim](https://github.com/LittleJianCH/pi-nvim)** `pinvim.editor`<br>v0.4.0 | Native Neovim UI on this device or the session machine, with isolated configuration sync and session-local agent access. | [简](https://github.com/LittleJianCH) | `pi-roam plugin install "$PWD"  # from a clone after npm ci` | [GitHub](https://github.com/LittleJianCH/pi-nvim) |
 | **[nvimrpc](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/nvimrpc)** `sawyer.nvimrpc`<br>v0.1.0 | Let Pi sessions read and edit running Neovim buffers over a WebSocket, with visible agent locks and selection-scoped prompts. | [Sawyer Powell](https://github.com/Sawyer-Powell) | `pi-roam plugin install <checkout>/pi-roam/plugins/nvimrpc` | [GitHub](https://github.com/Sawyer-Powell/systems/tree/main/pi-roam/plugins/nvimrpc) |
 | **[Office](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/office)** `jalco.office`<br>v0.1.0 | Shows Word documents, spreadsheets, slides and CSV files in Files, and lets agents read and write them. | [Justin Levine](https://github.com/jal-co) | `pi-roam plugin install "$PWD/plugins/office"  # from clone` | [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/office) |
 | **[OpenSpec](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/openspec-view)** `superdao.openspec`<br>v0.1.0 | See a project's OpenSpec changes: what is written, how far the tasks are, the archive and the specs; start the next step from there. | [T3 Labs](https://github.com/T3-Venture-Labs-Limited) | `pi-roam plugin install ./openspec-view  # from repo clone` | [GitHub](https://github.com/T3-Venture-Labs-Limited/pi-roam-plugins/tree/main/openspec-view) |
@@ -325,7 +327,7 @@ _54 plugins_
 
 ### Context, Compaction & Chat Tools
 
-_80 plugins_
+_81 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -365,6 +367,7 @@ _80 plugins_
 | **[continuo comments](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments)** `continuo.comments`<br>v0.1.0 | Select words in an answer and comment on them: the comment waits in the message field, under its quote. | [Giuseppe](https://github.com/giuseppeg) | `pi-roam plugin install git:github.com/giuseppeg/pi-continuo` | [GitHub](https://github.com/giuseppeg/pi-continuo/tree/main/plugins/comments) |
 | **[Conversation Navigation](https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav)** `ruter.conversation-nav`<br>v0.1.0 | Timeline navigation, conversation search, synced bookmarks and search history, and composer shortcuts with a synced prompt stash. | [Ruter](https://github.com/ruter) | `pi-roam plugin install <checkout>/packages/conversation-nav` | [GitHub](https://github.com/ruter/pi-roam-plugins/tree/main/packages/conversation-nav) |
 | **[Conversation Toolkit](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav)** `wuchao.conversation-nav`<br>v0.1.0 | Search and bookmark messages in the current conversation, preview turns on a timeline, and stash a draft while asking a quick question. | [jerrywu001](https://github.com/jerrywu001) | `pi-roam plugin install npm:@wc57242263/pi-roam-conversation-toolkit` | [GitHub](https://github.com/jerrywu001/pi-roam-plugins/tree/main/packages/conversation-nav) |
+| **[Duplicate Session](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session)** `david.duplicate`<br>v0.1.0 | Duplicate a conversation as a private session from the Coding sidebar. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/duplicate-session` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session) |
 | **[Early compaction](https://github.com/jan-bures/pi-roam-plugins/tree/main/compaction/plugin)** `local.compaction`<br>v0.1.0 | Summarizes long conversations in the background from a size you choose, instead of only when the model's context is nearly full. Requires pi.harness, pi.providers, pi.sessions. | [Jan Bureš](https://github.com/jan-bures) | `pi-roam plugin install "$PWD/compaction/plugin" --yes  # from repo root` | [GitHub](https://github.com/jan-bures/pi-roam-plugins/tree/main/compaction/plugin) |
 | **[Edit Message](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/edit-message)** `david.edit-message`<br>v0.1.0 | Edit and resend earlier prompts without overwriting the original conversation. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/edit-message` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/edit-message) |
 | **[Edit Message](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/edit-message)** `eysen.edit-message`<br>v0.3.2 | Edit your prompt without changing the conversation until you send. | [Falk](https://github.com/nesyeklaf) | `pi-roam plugin install npm:@nesyeklaf/pi-roam-edit-message` | [GitHub](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/edit-message) |
@@ -493,7 +496,7 @@ _74 plugins_
 
 ### Session Sidebar & Organization
 
-_83 plugins_
+_84 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -514,6 +517,7 @@ _83 plugins_
 | **[Coro](https://github.com/Narwhai/pi-roam-coro)** `roman.coro`<br>v0.1.0 | A stack of Pi sessions with a project Main, a pinned split and one reply box. Requires pi.coding, pi.sessions, pi.transcript. | [Roman Soriano](https://github.com/Narwhai) | `pi-roam plugin install "$PWD"  # from a clone` | [GitHub](https://github.com/Narwhai/pi-roam-coro) |
 | **[Desktop alerts](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/alerts)** `jalco.alerts`<br>v0.3.1 | macOS notifications when an agent needs you, fails or finishes while you're looking elsewhere. Click one to open the chat. | [Justin Levine](https://github.com/jal-co) | `pi-roam plugin install "$PWD/plugins/alerts"  # from clone` | [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/alerts) |
 | **[Double-at session picker](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/double-at)** `mtgr.double-at`<br>v0.2.0 | Type @@ to mention sessions across projects and see which agents are working. | [Mt1Gr](https://github.com/Mt1Gr) | `pi-roam plugin install "$PWD/pi-roam/plugins/double-at"  # from clone` | [GitHub](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/double-at) |
+| **[Drafts](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/drafts)** `david.drafts`<br>v0.1.0 | Keep multiple unfinished new sessions per project and reopen them from the Coding sidebar. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/drafts` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/drafts) |
 | **[Drag sessions to projects](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/session-drag)** `mtgr.session-drag`<br>v0.1.0 | Drag sessions between projects and Global in the Coding sidebar. | [Mt1Gr](https://github.com/Mt1Gr) | `pi-roam plugin install "$PWD/pi-roam/plugins/session-drag"  # from clone` | [GitHub](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/session-drag) |
 | **[Fast Sessions](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/fast-sessions)** `david.fast-sessions`<br>v0.1.0 | Keep all unarchived sessions ready in the owners browser. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/fast-sessions` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/fast-sessions) |
 | **[Fast Sessions](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/fast-sessions)** `tswy.fast-sessions`<br>v0.1.0 | Warm recent sessions and intentional rail destinations without mounting a session frame. | [wangyePHD](https://github.com/wangyePHD) | `pi-roam plugin install "$PWD/plugins/fast-sessions"  # from clone` | [GitHub](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/fast-sessions) |

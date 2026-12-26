@@ -13228,5 +13228,61 @@
     "author_github": "https://github.com/doitian",
     "verified_source": "GitHub plugin.json manifest (https://github.com/doitian/pi-roam-plugins/tree/main/plugins/pi-dotjam); checked 2026-12-27",
     "notes": "v0.1.0."
+  },
+  {
+    "id": "pinvim.editor",
+    "name": "Neovim",
+    "scope": "pi-roam",
+    "category": "Editors, Terminals & Dev Tools",
+    "description": "Native Neovim UI on this device or the session machine, with isolated configuration sync and session-local agent access.",
+    "repo_url": "https://github.com/LittleJianCH/pi-nvim",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD\"  # from a clone after npm ci",
+    "author_name": "简",
+    "author_github": "https://github.com/LittleJianCH",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/LittleJianCH/pi-nvim); checked 2026-12-27",
+    "notes": "v0.4.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "david.drafts",
+    "name": "Drafts",
+    "scope": "pi-roam",
+    "category": "Session Sidebar & Organization",
+    "description": "Keep multiple unfinished new sessions per project and reopen them from the Coding sidebar.",
+    "repo_url": "https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/drafts",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/drafts",
+    "author_name": "David Gasquez",
+    "author_github": "https://github.com/davidgasquez",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/drafts); checked 2026-12-27",
+    "notes": "v0.1.0. Requires david.sidebar, pi.coding, pi.transcript."
+  },
+  {
+    "id": "david.duplicate",
+    "name": "Duplicate Session",
+    "scope": "pi-roam",
+    "category": "Context, Compaction & Chat Tools",
+    "description": "Duplicate a conversation as a private session from the Coding sidebar.",
+    "repo_url": "https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/duplicate-session",
+    "author_name": "David Gasquez",
+    "author_github": "https://github.com/davidgasquez",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/duplicate-session); checked 2026-12-27",
+    "notes": "v0.1.0. Requires pi.coding, pi.harness, pi.sessions."
+  },
+  {
+    "id": "rcarmo.hydra",
+    "name": "Hydra",
+    "scope": "pi-roam",
+    "category": "Sandboxes & Machines",
+    "description": "Connect Linux machines to Pi Roam over Iroh with a single-use installation command.",
+    "repo_url": "https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/plugins/hydra\"  # from clone",
+    "author_name": "Rui Carmo",
+    "author_github": "https://github.com/rcarmo",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra); checked 2026-12-27",
+    "notes": "v0.1.0. Requires pi.environments, pi.harness."
   }
 ]
