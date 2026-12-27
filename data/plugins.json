@@ -2842,6 +2842,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "session.side-chat",
+    "name": "Side Chat",
+    "scope": "pi-roam",
+    "category": "Chat Editing, Branching & Quotes",
+    "description": "Side questions in a floating window over the chat, with saved side chats, a model and thinking picker, and the tool calls running now as context.",
+    "repo_url": "https://github.com/kanker2/pi-roam-side-chat",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-side-chat",
+    "author_name": "Kevin Oscar Arce Vera",
+    "author_github": "https://github.com/kanker2",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-side-chat/plugin.json (branch main); checked 2026-12-27",
+    "notes": "v0.1.0. Derived from narumiruna.side-chat (MIT). Requires pi.harness, pi.sessions, pi.providers, pi.transcript, pi.commands."
+  },
+  {
     "id": "local.side-chat",
     "name": "Side chats",
     "scope": "pi-roam",
