@@ -4326,6 +4326,20 @@
     "notes": "v0.1.1. Chromium browser beside Pi Roam conversations with shared control, annotations and developer tools; install Chromium with playwright. README currently tells users to add git:github.com/rolandkakonyi/pi-browser@main although the repo is rolandkakonyi/pi-roam-browser; verify the source string."
   },
   {
+    "id": "local.plugin-store",
+    "name": "Plugin Store",
+    "scope": "pi-roam",
+    "category": "Search, Web & Browsing",
+    "description": "Owner-only GUI Plugin Store app for Pi Roam (Home tile, Settings, ⌘K). Browse, search, sort by GitHub stars, preview README screenshots, and install/update/remove plugins from Official, Community Directory, Built-in, and custom JSON catalogs via native pi.control.plugins RPCs. Supports English and Simplified Chinese.",
+    "repo_url": "https://github.com/sounfury/pi-roam-plugin-store",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sounfury/pi-roam-plugin-store",
+    "author_name": "sounfury",
+    "author_github": "https://github.com/sounfury",
+    "verified_source": "GitHub plugin.json manifest sounfury/pi-roam-plugin-store/plugin.json (branch main); checked 2026-12-27",
+    "notes": "v0.2.0. Requires Pi Roam 1.11.0+ and built-in plugins pi.control, pi.chrome and pi.home. Uses native pi.control.plugins RPCs (no CLI shell-out). Subfolder plugins are sparse-cloned under ~/.local/share/pi/plugin-store-clones; npm fallback tarballs extract to ~/.local/share/pi/plugin-store-npm. GitHub star counts use local GITHUB_TOKEN/GH_TOKEN/gh auth token when available and fall back to the public daily data/stars.json snapshot otherwise."
+  },
+  {
     "id": "posvdm.web-search",
     "name": "Provider Web Search",
     "scope": "pi-roam",
