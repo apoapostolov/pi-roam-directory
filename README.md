@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (951 community Pi Roam plugins across 951 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (952 community Pi Roam plugins across 952 public repositories and packages)
 
 ## Contents
 
@@ -34,7 +34,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-951 verified community plugins across 951 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+952 verified community plugins across 952 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -53,7 +53,7 @@ Each category has its own page with the A–Z plugin table:
 | Session Sidebar, Projects & Naming | 62 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
 | Inbox, Boards & Notifications | 22 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
 | Messaging & Collaboration | 53 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
-| Search, Web & Browsing | 46 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
+| Search, Web & Browsing | 47 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
 | Voice, Dictation & Media | 37 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
 | Automation & Scheduling | 31 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
 | Themes & Appearance | 55 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
