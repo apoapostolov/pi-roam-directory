@@ -6272,6 +6272,20 @@
     "notes": "v1.6.2. Searchable notebooks with revision history, local BM25 ranking and optional AI review; install only the plugins/memory folder. Repo includes a SKILL.md installer."
   },
   {
+    "id": "bryant.playground",
+    "name": "Pi Roam Labs",
+    "scope": "pi-roam",
+    "category": "Notes, Learning & Onboarding",
+    "description": "Explore agent memory, delegation, caching and permissions in four local simulations, then try 17 guided labs and 11 field notes in English, Simplified Chinese or Japanese.",
+    "repo_url": "https://github.com/Bryant-Yang/pi-roam-labs",
+    "demo_url": "https://github.com/Bryant-Yang/pi-roam-labs/blob/v0.5.0/media/sidebar-en.webp",
+    "install_cmd": "pi-roam plugin install git:github.com/Bryant-Yang/pi-roam-labs@v0.5.0",
+    "author_name": "Bryant-Yang",
+    "author_github": "https://github.com/Bryant-Yang",
+    "verified_source": "GitHub plugin.json manifest Bryant-Yang/pi-roam-labs/plugin.json (tag v0.5.0); checked 2026-12-28",
+    "notes": "v0.5.0. Tested on Pi Roam 1.12.0. Simulations need no model or external service. Optional lab prompts require Send access and explicit confirmation; they may consume model credits or run tools."
+  },
+  {
     "id": "nabajitb.mol-blender",
     "name": "Pi Roam MolBlender",
     "scope": "pi-roam",
