@@ -3486,6 +3486,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "session.tags",
+    "name": "Session tags",
+    "scope": "pi-roam",
+    "category": "Session Sidebar, Projects & Naming",
+    "description": "Colour tags on sessions, shared by everyone who can open the session. Tagged sessions are grouped by colour in the Coding sidebar.",
+    "repo_url": "https://github.com/kanker2/pi-roam-session-tags",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-session-tags",
+    "author_name": "Kevin Oscar Arce Vera",
+    "author_github": "https://github.com/kanker2",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-session-tags/plugin.json (branch main); checked 2026-12-28",
+    "notes": "v0.1.0. Pi Roam 1.10+. Separate implementation; the idea comes from vantuh.tags, which keeps each person's tags apart."
+  },
+  {
     "id": "david.sidebar",
     "name": "Sidebar Chevron",
     "scope": "pi-roam",
