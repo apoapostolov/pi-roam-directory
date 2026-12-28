@@ -7,6 +7,8 @@ the same files.
 
 from __future__ import annotations
 
+import argparse
+import html
 import json
 import re
 from pathlib import Path
@@ -15,6 +17,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "plugins.json"
 CATEGORIES_DIR = ROOT / "categories"
 README_PATH = ROOT / "README.md"
+DOCS_DIR = ROOT / "docs"
+SITE_PATH = DOCS_DIR / "index.html"
 
 # Preserve the established category order from the original README. Categories
 # not listed here are appended alphabetically so new categories still render.
@@ -52,6 +56,7 @@ README_TEMPLATE = """# Pi Roam Directory
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
 - Catalog data: [`data/plugins.json`](data/plugins.json) ({total} community Pi Roam plugins across {repo_count} public repositories and packages)
+- Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
 
@@ -116,7 +121,7 @@ Submissions are welcome. A pull request should add one plugin (or one monorepo w
 python3 scripts/render_docs.py
 ```
 
-This deterministically regenerates `README.md` and `categories/<slug>.md` from `data/plugins.json`; commit the updated JSON and generated docs together. Maintainers can also regenerate `categories/*.md` with the same command after editing the catalog.
+This deterministically regenerates `README.md`, `categories/<slug>.md`, and `docs/index.html` from `data/plugins.json`; commit the updated JSON and generated docs together. Run `python3 scripts/render_docs.py --check` to verify generated outputs match `data/plugins.json` offline.
 
 Requirements:
 
@@ -206,7 +211,471 @@ def render_category(category: str, plugins: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+def render_site(plugins: list[dict], ordered_cats: list[str], counts: dict[str, int], repo_count: int) -> str:
+    """Render a zero-CDN, self-contained searchable static catalog page."""
+    records = []
+    for p in sorted(
+        plugins,
+        key=lambda x: ((x.get("name") or "").lower(), (x.get("id") or "").lower()),
+    ):
+        version, _notes = extract_version_and_notes(p.get("notes"))
+        records.append(
+            {
+                "id": p.get("id") or "",
+                "name": p.get("name") or "",
+                "category": p.get("category") or "",
+                "description": p.get("description") or "",
+                "version": version,
+                "author": p.get("author_name") or "",
+                "author_url": p.get("author_github") or "",
+                "repo": p.get("repo_url") or "",
+                "demo": p.get("demo_url") or "",
+                "install": p.get("install_cmd") or "",
+            }
+        )
+
+    payload = {
+        "total": len(records),
+        "repos": repo_count,
+        "categories": [{"name": c, "count": counts[c]} for c in ordered_cats],
+        "plugins": records,
+    }
+    # Escape '<', '>', '&', and line separators so inline JSON cannot break out of <script>
+    json_blob = (
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("&", "\\u0026")
+        .replace("\u2028", "\\u2028")
+        .replace("\u2029", "\\u2029")
+    )
+
+    title = html.escape("Pi Roam Directory")
+    total_str = str(len(records))
+    repo_str = str(repo_count)
+    cat_str = str(len(ordered_cats))
+
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="Searchable catalog of {total_str} verified community Pi Roam plugins across {cat_str} categories.">
+<style>
+:root {{
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-alt: #eef1f5;
+  --border: #d8dee6;
+  --text: #161b22;
+  --muted: #57606a;
+  --accent: #0969da;
+  --accent-bg: #dbeafe;
+  --code-bg: #f0f3f7;
+  --ok: #1a7f37;
+}}
+@media (prefers-color-scheme: dark) {{
+  :root {{
+    --bg: #0d1117;
+    --surface: #161b22;
+    --surface-alt: #21262d;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --accent-bg: #1f334d;
+    --code-bg: #0b0f14;
+    --ok: #3fb950;
+  }}
+}}
+* {{ box-sizing: border-box; }}
+body {{
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+}}
+a {{ color: var(--accent); text-decoration: none; }}
+a:hover {{ text-decoration: underline; }}
+.wrap {{ max-width: 1220px; margin: 0 auto; padding: 24px 20px 64px; }}
+header {{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}}
+header h1 {{ margin: 0 0 4px; font-size: 1.85rem; letter-spacing: -0.02em; }}
+.sub {{ margin: 0; color: var(--muted); font-size: 0.95rem; }}
+.top-links {{ display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.9rem; }}
+.controls {{
+  margin: 20px 0 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}}
+#search {{
+  flex: 1 1 320px;
+  padding: 10px 14px;
+  font-size: 0.98rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+}}
+#search:focus {{ border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-bg); }}
+#count {{ color: var(--muted); font-size: 0.9rem; white-space: nowrap; }}
+.pills {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 20px;
+}}
+.pill {{
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}}
+.pill:hover {{ background: var(--surface-alt); }}
+.pill.active {{
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}}
+.pill .n {{ opacity: 0.72; margin-left: 4px; font-variant-numeric: tabular-nums; }}
+.grid {{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 14px;
+}}
+.card {{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}}
+.card-head {{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}}
+.card-title {{ font-weight: 600; font-size: 1rem; margin: 0; }}
+.meta-row {{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--muted);
+}}
+.badge {{
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.74rem;
+  color: var(--text);
+}}
+.cat-tag {{
+  background: var(--accent-bg);
+  color: var(--accent);
+  border-radius: 5px;
+  padding: 1px 7px;
+  font-size: 0.74rem;
+  font-weight: 500;
+}}
+.desc {{ margin: 0; font-size: 0.88rem; color: var(--text); flex: 1 1 auto; }}
+.install {{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+}}
+.install code {{
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.76rem;
+}}
+.copy-btn {{
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 5px;
+  padding: 3px 8px;
+  font-size: 0.74rem;
+  cursor: pointer;
+}}
+.copy-btn:hover {{ background: var(--surface-alt); }}
+.copy-btn.copied {{ border-color: var(--ok); color: var(--ok); }}
+.card-foot {{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}}
+.links {{ display: flex; gap: 10px; }}
+.more-wrap {{ text-align: center; margin-top: 24px; }}
+#show-more {{
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}}
+#show-more:hover {{ background: var(--surface-alt); }}
+footer {{
+  margin-top: 28px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Pi Roam Directory</h1>
+      <p class="sub">{total_str} verified community plugins across {repo_str} repositories and {cat_str} categories.</p>
+    </div>
+    <nav class="top-links">
+      <a href="https://github.com/exomoon0/pi-roam-directory">GitHub</a>
+      <a href="https://github.com/exomoon0/pi-roam-directory/blob/main/data/plugins.json">plugins.json</a>
+    </nav>
+  </header>
+
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search by name, plugin id, description, or author..." autocomplete="off" spellcheck="false">
+    <span id="count"></span>
+  </div>
+
+  <div id="pills" class="pills" role="group" aria-label="Filter by category"></div>
+
+  <main id="grid" class="grid"></main>
+  <div class="more-wrap">
+    <button id="show-more" type="button" hidden>Show more</button>
+  </div>
+
+  <footer>
+    Generated deterministically from <code>data/plugins.json</code>. Review plugin source code before installing.
+  </footer>
+</div>
+
+<script id="catalog-data" type="application/json">{json_blob}</script>
+<script>
+(() => {{
+  const data = JSON.parse(document.getElementById("catalog-data").textContent);
+  const allPlugins = data.plugins;
+  const searchEl = document.getElementById("search");
+  const pillsEl = document.getElementById("pills");
+  const gridEl = document.getElementById("grid");
+  const countEl = document.getElementById("count");
+  const moreBtn = document.getElementById("show-more");
+
+  const PAGE = 120;
+  let activeCategory = "";
+  let query = "";
+  let visible = PAGE;
+  let filtered = allPlugins;
+
+  function makeEl(tag, cls, text) {{
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }}
+
+  function renderPills() {{
+    pillsEl.textContent = "";
+    const allBtn = makeEl("button", "pill" + (activeCategory === "" ? " active" : ""));
+    allBtn.type = "button";
+    allBtn.append(document.createTextNode("All"), makeEl("span", "n", String(data.total)));
+    allBtn.addEventListener("click", () => {{
+      activeCategory = "";
+      visible = PAGE;
+      renderPills();
+      applyFilter();
+    }});
+    pillsEl.append(allBtn);
+
+    for (const c of data.categories) {{
+      const btn = makeEl("button", "pill" + (activeCategory === c.name ? " active" : ""));
+      btn.type = "button";
+      btn.append(document.createTextNode(c.name), makeEl("span", "n", String(c.count)));
+      btn.addEventListener("click", () => {{
+        activeCategory = activeCategory === c.name ? "" : c.name;
+        visible = PAGE;
+        renderPills();
+        applyFilter();
+      }});
+      pillsEl.append(btn);
+    }}
+  }}
+
+  function buildCard(p) {{
+    const card = makeEl("article", "card");
+
+    const head = makeEl("div", "card-head");
+    const title = makeEl("h3", "card-title");
+    const tLink = makeEl("a", "", p.name);
+    tLink.href = p.repo;
+    tLink.target = "_blank";
+    tLink.rel = "noopener noreferrer";
+    title.append(tLink);
+    head.append(title);
+    if (p.version) head.append(makeEl("span", "badge", p.version));
+    card.append(head);
+
+    const meta = makeEl("div", "meta-row");
+    meta.append(makeEl("span", "badge", p.id));
+    meta.append(makeEl("span", "cat-tag", p.category));
+    card.append(meta);
+
+    card.append(makeEl("p", "desc", p.description));
+
+    if (p.install) {{
+      const inst = makeEl("div", "install");
+      const code = makeEl("code", "", p.install);
+      code.title = p.install;
+      const btn = makeEl("button", "copy-btn", "Copy");
+      btn.type = "button";
+      btn.addEventListener("click", () => {{
+        if (navigator.clipboard && navigator.clipboard.writeText) {{
+          navigator.clipboard.writeText(p.install).catch(() => {{}});
+        }}
+        btn.textContent = "Copied";
+        btn.classList.add("copied");
+        setTimeout(() => {{
+          btn.textContent = "Copy";
+          btn.classList.remove("copied");
+        }}, 1400);
+      }});
+      inst.append(code, btn);
+      card.append(inst);
+    }}
+
+    const foot = makeEl("div", "card-foot");
+    if (p.author_url) {{
+      const a = makeEl("a", "", p.author);
+      a.href = p.author_url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      foot.append(a);
+    }} else {{
+      foot.append(makeEl("span", "", p.author));
+    }}
+
+    const links = makeEl("div", "links");
+    const gh = makeEl("a", "", "GitHub");
+    gh.href = p.repo;
+    gh.target = "_blank";
+    gh.rel = "noopener noreferrer";
+    links.append(gh);
+    if (p.demo) {{
+      const dm = makeEl("a", "", "Demo");
+      dm.href = p.demo;
+      dm.target = "_blank";
+      dm.rel = "noopener noreferrer";
+      links.append(dm);
+    }}
+    foot.append(links);
+    card.append(foot);
+
+    return card;
+  }}
+
+  function renderGrid() {{
+    gridEl.textContent = "";
+    const slice = filtered.slice(0, visible);
+    const frag = document.createDocumentFragment();
+    for (const p of slice) frag.append(buildCard(p));
+    gridEl.append(frag);
+
+    countEl.textContent = filtered.length === data.total
+      ? `${{data.total}} plugins`
+      : `${{filtered.length}} of ${{data.total}} plugins`;
+
+    const remaining = filtered.length - slice.length;
+    if (remaining > 0) {{
+      moreBtn.hidden = false;
+      moreBtn.textContent = `Show more (${{remaining}} remaining)`;
+    }} else {{
+      moreBtn.hidden = true;
+    }}
+  }}
+
+  function applyFilter() {{
+    const q = query.trim().toLowerCase();
+    filtered = allPlugins.filter((p) => {{
+      if (activeCategory && p.category !== activeCategory) return false;
+      if (!q) return true;
+      return (
+        p.name.toLowerCase().includes(q) ||
+        p.id.toLowerCase().includes(q) ||
+        p.description.toLowerCase().includes(q) ||
+        p.author.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+      );
+    }});
+    renderGrid();
+  }}
+
+  searchEl.addEventListener("input", () => {{
+    query = searchEl.value;
+    visible = PAGE;
+    applyFilter();
+  }});
+
+  moreBtn.addEventListener("click", () => {{
+    visible += PAGE;
+    renderGrid();
+  }});
+
+  renderPills();
+  renderGrid();
+}})();
+</script>
+</body>
+</html>
+"""
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Verify generated files match data/plugins.json without writing.",
+    )
+    args = parser.parse_args()
+
     plugins = json.loads(DATA_PATH.read_text(encoding="utf-8"))
 
     categories: list[str] = []
@@ -218,8 +687,6 @@ def main() -> None:
             grouped[category] = []
         grouped[category].append(plugin)
 
-    CATEGORIES_DIR.mkdir(parents=True, exist_ok=True)
-
     slugs: dict[str, str] = {}
     for category in categories:
         slug = slugify(category)
@@ -227,17 +694,12 @@ def main() -> None:
             raise SystemExit(f"Duplicate category slug: {slug}")
         slugs[category] = slug
 
-    expected_files = {f"{slugs[c]}.md" for c in categories}
-    for existing in CATEGORIES_DIR.glob("*.md"):
-        if existing.name not in expected_files:
-            existing.unlink()
-
-    for category in categories:
-        output = CATEGORIES_DIR / f"{slugs[category]}.md"
-        output.write_text(render_category(category, grouped[category]), encoding="utf-8")
-
     ordered = ordered_categories(categories, {c: len(grouped[c]) for c in categories})
-    repo_count = len({p.get("repo_url") for p in plugins})
+    repo_count = len({
+        re.sub(r"/(tree|blob)/.*$", "", str(p.get("repo_url", "")).rstrip("/")).lower()
+        for p in plugins
+        if p.get("repo_url")
+    })
     category_rows = []
     for category in ordered:
         slug = slugs[category]
@@ -246,12 +708,54 @@ def main() -> None:
             f"| {cell(category)} | {count} | [{slug}.md](categories/{slug}.md) |"
         )
 
-    readme = README_TEMPLATE.format(
-        total=len(plugins),
-        repo_count=repo_count,
-        category_rows="\n".join(category_rows),
-    )
-    README_PATH.write_text(readme, encoding="utf-8")
+    expected_outputs: dict[Path, str] = {
+        README_PATH: README_TEMPLATE.format(
+            total=len(plugins),
+            repo_count=repo_count,
+            category_rows="\n".join(category_rows),
+        ),
+        SITE_PATH: render_site(
+            plugins,
+            ordered,
+            {c: len(grouped[c]) for c in categories},
+            repo_count,
+        ),
+    }
+    for category in categories:
+        expected_outputs[CATEGORIES_DIR / f"{slugs[category]}.md"] = render_category(
+            category, grouped[category]
+        )
+
+    expected_cat_files = {f"{slugs[c]}.md" for c in categories}
+
+    if args.check:
+        stale = []
+        if CATEGORIES_DIR.exists():
+            for existing in sorted(CATEGORIES_DIR.glob("*.md")):
+                if existing.name not in expected_cat_files:
+                    stale.append(str(existing.relative_to(ROOT)))
+        for path, expected in sorted(expected_outputs.items()):
+            if not path.exists() or path.read_text(encoding="utf-8") != expected:
+                stale.append(str(path.relative_to(ROOT)))
+        if stale:
+            raise SystemExit(
+                "Generated docs are out of date:\n" + "\n".join(f"  - {s}" for s in stale)
+            )
+        print(
+            f"OK: {len(plugins)} plugins, {len(categories)} categories, "
+            f"{len(expected_outputs)} generated files up to date."
+        )
+        return
+
+    CATEGORIES_DIR.mkdir(parents=True, exist_ok=True)
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+
+    for existing in CATEGORIES_DIR.glob("*.md"):
+        if existing.name not in expected_cat_files:
+            existing.unlink()
+
+    for path, content in expected_outputs.items():
+        path.write_text(content, encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 # Chat Editing, Branching & Quotes
 
-_48 plugins_
+_49 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ _48 plugins_
 | **[Edit Message](https://github.com/Kadomis/pi-edit-message)** `syzygy.edit-message`<br>v0.1.0 | Edit any message in a session: roll the conversation and workspace files back to that checkpoint, then send the edited message to continue. | [Syzygy](https://github.com/Kadomis) | `pi-roam plugin install git:github.com/Kadomis/pi-edit-message` | [GitHub](https://github.com/Kadomis/pi-edit-message) |
 | **[Fork Chat](https://github.com/chrisbyboston/pi-roam-plugins/tree/main/plugins/fork-chat)** `chrisbyboston.fork-chat`<br>v0.2.2 | Adds a fork icon beside Copy under each finished answer (via Answer Actions) to create a new chat with the history up to that point, named with a (1) iterator. | [Chris Reynolds](https://github.com/chrisbyboston) | `pi-roam plugin install "$PWD/plugins/fork-chat"  # from clone` | [GitHub](https://github.com/chrisbyboston/pi-roam-plugins/tree/main/plugins/fork-chat) |
 | **[Fork from here](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/fork)** `eysen.fork`<br>v0.2.1 | Start a private session at one of your prompts or a finished agent reply. | [Falk](https://github.com/nesyeklaf) | `pi-roam plugin install npm:@nesyeklaf/pi-roam-fork` | [GitHub](https://github.com/nesyeklaf/pi-roam-plugins/tree/main/packages/fork) |
+| **[Free answer](https://github.com/mirkobozzetto/pi-roam-setup/tree/main/free-answer)** `mirko.free-answer`<br>v0.1.0 | Adds a field for your own words under the choices of a question an agent asks. | [mirkobozzetto](https://github.com/mirkobozzetto) | `pi-roam plugin install "$PWD/free-answer"  # from clone` | [GitHub](https://github.com/mirkobozzetto/pi-roam-setup/tree/main/free-answer) |
 | **[Handoff Chat](https://github.com/chrisbyboston/pi-roam-plugins/tree/main/plugins/handoff-chat)** `chrisbyboston.handoff-chat`<br>v0.2.0 | Adds a handoff icon beside Copy and Fork under each finished answer to summarize the chat up to that point (with an optional focus line) into a fresh session. | [Chris Reynolds](https://github.com/chrisbyboston) | `pi-roam plugin install "$PWD/plugins/handoff-chat"  # from clone` | [GitHub](https://github.com/chrisbyboston/pi-roam-plugins/tree/main/plugins/handoff-chat) |
 | **[Idea Picker](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/idea-picker)** `narumiruna.idea-picker`<br>v0.1.0 | Compare ranked ideas beside chat and send your choices back to Pi for discussion. | [なるみ](https://github.com/narumiruna) | `pi-roam plugin install "$PWD/packages/idea-picker"  # from clone` | [GitHub](https://github.com/narumiruna/pi-roam-plugins/tree/main/packages/idea-picker) |
 | **[Image annotations](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/annotations)** `satochiche.annotations`<br>v0.1.0 | Pin comments to images and visualizations, then draft a reply here or in a new private session. | [Michael Chiche](https://github.com/michaelchiche) | `pi-roam plugin install "$PWD/plugins/annotations"  # from clone` | [GitHub](https://github.com/michaelchiche/pi-roam-plugins/tree/main/plugins/annotations) |

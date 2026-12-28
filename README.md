@@ -2,7 +2,8 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (958 community Pi Roam plugins across 958 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1034 community Pi Roam plugins across 468 public repositories and packages)
+- Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
 
@@ -34,36 +35,36 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-958 verified community plugins across 958 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1034 verified community plugins across 468 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
 | Category | Plugins | Browse |
 |---|---:|---|
-| Approvals, Secrets & Sign-in | 32 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
-| Sandboxes & Machines | 30 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
+| Approvals, Secrets & Sign-in | 41 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
+| Sandboxes & Machines | 34 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
 | Cloud & Subscription Providers | 38 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
-| Local Models, Routers & Model Pickers | 36 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
-| Git, PRs & Code Review | 47 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
-| Editors, Terminals & Dev Tools | 55 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
-| Context, Compaction & Memory | 36 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
-| Chat Editing, Branching & Quotes | 48 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
-| Multi-Agent, Swarms & Orchestration | 43 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
-| Plans, Tasks, Skills & MCP | 31 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
-| Session Sidebar, Projects & Naming | 64 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
-| Inbox, Boards & Notifications | 22 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
-| Messaging & Collaboration | 53 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
-| Search, Web & Browsing | 47 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
-| Voice, Dictation & Media | 37 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
+| Local Models, Routers & Model Pickers | 40 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
+| Git, PRs & Code Review | 51 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
+| Editors, Terminals & Dev Tools | 57 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
+| Context, Compaction & Memory | 42 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
+| Chat Editing, Branching & Quotes | 49 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
+| Multi-Agent, Swarms & Orchestration | 45 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
+| Plans, Tasks, Skills & MCP | 32 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
+| Session Sidebar, Projects & Naming | 66 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
+| Inbox, Boards & Notifications | 28 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
+| Messaging & Collaboration | 54 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
+| Search, Web & Browsing | 49 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
+| Voice, Dictation & Media | 44 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
 | Automation & Scheduling | 31 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
-| Themes & Appearance | 55 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
+| Themes & Appearance | 63 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
 | Inline Widgets, Visuals & Canvas | 29 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
-| UI Layout, Input & Accessibility | 43 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
+| UI Layout, Input & Accessibility | 45 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
 | Notes, Learning & Onboarding | 57 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
-| Quotas, Limits & Cost | 42 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
-| Telemetry, Speed & Host Monitors | 33 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
-| Remote Access & Host Utilities | 45 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
-| Fun & Games | 4 | [fun-and-games.md](categories/fun-and-games.md) |
+| Quotas, Limits & Cost | 48 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
+| Telemetry, Speed & Host Monitors | 34 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
+| Remote Access & Host Utilities | 51 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
+| Fun & Games | 6 | [fun-and-games.md](categories/fun-and-games.md) |
 
 ## Requirement notes worth knowing
 
@@ -90,7 +91,7 @@ Submissions are welcome. A pull request should add one plugin (or one monorepo w
 python3 scripts/render_docs.py
 ```
 
-This deterministically regenerates `README.md` and `categories/<slug>.md` from `data/plugins.json`; commit the updated JSON and generated docs together. Maintainers can also regenerate `categories/*.md` with the same command after editing the catalog.
+This deterministically regenerates `README.md`, `categories/<slug>.md`, and `docs/index.html` from `data/plugins.json`; commit the updated JSON and generated docs together. Run `python3 scripts/render_docs.py --check` to verify generated outputs match `data/plugins.json` offline.
 
 Requirements:
 
