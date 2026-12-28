@@ -2268,6 +2268,20 @@
     "notes": "v0.1.0. Verified community Pi Roam plugin."
   },
   {
+    "id": "local.context",
+    "name": "Context Editor",
+    "scope": "pi-roam",
+    "category": "Context, Compaction & Memory",
+    "description": "Let Pi Roam agents prune, summarize and restore their working context without rewriting the saved chat.",
+    "repo_url": "https://github.com/jacobhausler/pi-roam-context-editor",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-context-editor",
+    "author_name": "Jacob Hausler",
+    "author_github": "https://github.com/jacobhausler",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/jacobhausler/pi-roam-context-editor); checked 2026-12-28",
+    "notes": "v0.3.0. Requires pi.harness and Pi Roam 1.11+."
+  },
+  {
     "id": "local.contextfold",
     "name": "Context Fold",
     "scope": "pi-roam",
@@ -3190,6 +3204,20 @@
     "author_github": "https://github.com/davidgasquez",
     "verified_source": "GitHub plugin.json manifest (https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/fast-sessions); checked 2026-12-23",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "local.folder",
+    "name": "Folder",
+    "scope": "pi-roam",
+    "category": "Session Sidebar, Projects & Naming",
+    "description": "Organize chat sessions into folders: bare places in Coding that hold sessions and nested folders, with no start folder, machine or model of their own.",
+    "repo_url": "https://github.com/jacobhausler/pi-roam-folder",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:pi-roam-folder",
+    "author_name": "Jacob Hausler",
+    "author_github": "https://github.com/jacobhausler",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/jacobhausler/pi-roam-folder); checked 2026-12-28",
+    "notes": "v0.2.0. Requires pi.coding, pi.sessions and Pi Roam 1.11+."
   },
   {
     "id": "feed",

@@ -2,7 +2,7 @@
 
 # Session Sidebar, Projects & Naming
 
-_62 plugins_
+_63 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ _62 plugins_
 | **[Drag sessions to projects](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/session-drag)** `mtgr.session-drag`<br>v0.1.0 | Drag sessions between projects and Global in the Coding sidebar. | [Mt1Gr](https://github.com/Mt1Gr) | `pi-roam plugin install "$PWD/pi-roam/plugins/session-drag"  # from clone` | [GitHub](https://github.com/Mt1Gr/agents-native-slopware/tree/main/pi-roam/plugins/session-drag) |
 | **[Fast Sessions](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/fast-sessions)** `david.fast-sessions`<br>v0.1.0 | Keep all unarchived sessions ready in the owners browser. | [David Gasquez](https://github.com/davidgasquez) | `pi-roam plugin install <checkout>/modules/agents/pi-roam/plugins/fast-sessions` | [GitHub](https://github.com/davidgasquez/dotfiles/tree/main/modules/agents/pi-roam/plugins/fast-sessions) |
 | **[Fast Sessions](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/fast-sessions)** `tswy.fast-sessions`<br>v0.1.0 | Warm recent sessions and intentional rail destinations without mounting a session frame. | [wangyePHD](https://github.com/wangyePHD) | `pi-roam plugin install "$PWD/plugins/fast-sessions"  # from clone` | [GitHub](https://github.com/wangyePHD/pi-roam-plugins/tree/main/plugins/fast-sessions) |
+| **[Folder](https://github.com/jacobhausler/pi-roam-folder)** `local.folder`<br>v0.2.0 | Organize chat sessions into folders: bare places in Coding that hold sessions and nested folders, with no start folder, machine or model of their own. | [Jacob Hausler](https://github.com/jacobhausler) | `pi-roam plugin install npm:pi-roam-folder` | [GitHub](https://github.com/jacobhausler/pi-roam-folder) |
 | **[jalco-sidebar](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/jalco-sidebar)** `jalco.sidebar`<br>v0.8.0 | The sidebar as one list: your sessions by the repository they work in, with where each stands, its pull requests, and Stash and Clean up. Based on Threads by Dan Bachelder (github.com/dbachelder/pi-roam-threads). | [Justin Levine](https://github.com/jal-co) | `pi-roam plugin install "$PWD/plugins/jalco-sidebar"  # from clone` | [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/jalco-sidebar) |
 | **[Lanes](https://github.com/kostasxyz/pi-roam-lanes)** `skapator.lanes`<br>v0.1.2 | A project-based sidebar for Pi Roam that puts agent questions and failures first. | [Kostas X](https://github.com/kostasxyz) | `pi-roam plugin install https://github.com/kostasxyz/pi-roam-lanes` | [GitHub](https://github.com/kostasxyz/pi-roam-lanes) |
 | **[Machines sidebar](https://github.com/Yoliani/pi-roam-stack/tree/main/plugins/pi-roam-machines-sidebar)** `edgardo.machines`<br>v0.3.1 | Groups the coding app's sidebar by machine: each machine folds open to its projects and sessions. The usual tree of places stays available below it. | [Edgardo](https://github.com/Yoliani) | `pi-roam plugin install "$PWD/plugins/pi-roam-machines-sidebar"  # from clone` | [GitHub](https://github.com/Yoliani/pi-roam-stack/tree/main/plugins/pi-roam-machines-sidebar) |

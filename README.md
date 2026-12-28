@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (949 community Pi Roam plugins across 949 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (951 community Pi Roam plugins across 951 public repositories and packages)
 
 ## Contents
 
@@ -34,7 +34,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-949 verified community plugins across 949 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+951 verified community plugins across 951 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -46,11 +46,11 @@ Each category has its own page with the A–Z plugin table:
 | Local Models, Routers & Model Pickers | 36 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
 | Git, PRs & Code Review | 46 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
 | Editors, Terminals & Dev Tools | 55 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
-| Context, Compaction & Memory | 35 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
+| Context, Compaction & Memory | 36 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
 | Chat Editing, Branching & Quotes | 46 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
 | Multi-Agent, Swarms & Orchestration | 43 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
 | Plans, Tasks, Skills & MCP | 31 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
-| Session Sidebar, Projects & Naming | 62 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
+| Session Sidebar, Projects & Naming | 63 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
 | Inbox, Boards & Notifications | 22 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
 | Messaging & Collaboration | 53 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
 | Search, Web & Browsing | 46 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
