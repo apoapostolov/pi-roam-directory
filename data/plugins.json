@@ -13396,5 +13396,19 @@
     "author_github": "https://github.com/rcarmo",
     "verified_source": "GitHub plugin.json manifest (https://github.com/rcarmo/pi-roam-plugins/tree/main/plugins/hydra); checked 2026-12-27",
     "notes": "v0.1.0. Requires pi.environments, pi.harness."
+  },
+  {
+    "id": "joshua.paste-editor",
+    "name": "Paste editor",
+    "scope": "pi-roam",
+    "category": "UI Layout, Input & Accessibility",
+    "description": "Click or tap a pasted block in the message field to unfold it into editable text in place.",
+    "repo_url": "https://github.com/sujoshua/pi-roam-paste",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/sujoshua/pi-roam-paste@v1.0.0 --yes",
+    "author_name": "joshua",
+    "author_github": "https://github.com/sujoshua",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/sujoshua/pi-roam-paste/blob/v1.0.0/plugin.json); checked 2026-12-28",
+    "notes": "v1.0.0. Requires Pi Roam 1.11.0 or newer. No additional accounts or services."
   }
 ]

@@ -2,7 +2,7 @@
 
 # UI Layout, Input & Accessibility
 
-_42 plugins_
+_43 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ _42 plugins_
 | **[Notifications](https://github.com/crpier/pi-roam-plugins/tree/main/notifications)** `crpier.notifications`<br>v0.1.0 | Keyboard clacks for new session answers, with volume and focus controls. | [Cristian Piersinaru](https://github.com/crpier) | `pi-roam plugin install "$PWD/notifications"  # from clone` | [GitHub](https://github.com/crpier/pi-roam-plugins/tree/main/notifications) |
 | **[Odin Remastered bridge](https://github.com/ClickPM/pi-roam-odin/tree/main/plugin)** `clickpm.odin`<br>v0.1.0 | Streams sessions and transcripts to the Remastered native UI of Pi Roam Remastered, and synchronizes route and titlebar state. Does nothing in a browser tab. | [ClickPM](https://github.com/ClickPM) | `pi-roam plugin install ./plugin  # from cloned repo (git clone --recurse-submodules)` | [GitHub](https://github.com/ClickPM/pi-roam-odin/tree/main/plugin) |
 | **[Panes as tabs](https://github.com/vantuh/pi-roam-plugins/tree/main/panes-as-tabs)** `vantuh.panes-as-tabs`<br>v0.1.0 | Opens Terminals, Steps and Changes as a tab beside the chat, using the session's whole width, instead of a split beside or under it. Escape on the Steps tab goes back to the chat. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/panes-as-tabs` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/panes-as-tabs) |
+| **[Paste editor](https://github.com/sujoshua/pi-roam-paste)** `joshua.paste-editor`<br>v1.0.0 | Click or tap a pasted block in the message field to unfold it into editable text in place. | [joshua](https://github.com/sujoshua) | `pi-roam plugin install git:github.com/sujoshua/pi-roam-paste@v1.0.0 --yes` | [GitHub](https://github.com/sujoshua/pi-roam-paste) |
 | **[Phone keyboard](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/resume-keyboard)** `jl.resume-keyboard`<br>v0.2.0 | On a phone, the message box stands right above the on-screen keyboard, also in Radius, and coming back to Pi leaves the keyboard closed until you tap a field. | [LJimmy9](https://github.com/LJimmy9) | `pi-roam plugin install https://github.com/LJimmy9/agent-extensions` | [GitHub](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/resume-keyboard) |
 | **[Pi Roam UI tweaks](https://github.com/doitian/pi-roam-plugins/tree/main/plugins/pi-roam-ui-tweaks)** `pi-roam-ui-tweaks`<br>v0.6.0 | UI tweaks: commands that toggle the Terminals, Files and Changes panes of a session area, next/previous session commands for cycling the sessions beside the current one, closing a terminal when its program exits successfully, and a terminal font setting for this device. | [ian](https://github.com/doitian) | `pi-roam plugin install "$PWD/plugins/pi-roam-ui-tweaks"  # from clone` | [GitHub](https://github.com/doitian/pi-roam-plugins/tree/main/plugins/pi-roam-ui-tweaks) |
 | **[Plugin settings](https://github.com/andornaut/pi-roam-plugin-settings)** `andornaut.plugin-settings`<br>v0.1.1 | Pi Roam plugin that shows the settings of every plugin in one app. | [Biniam Bekele](https://github.com/andornaut) | `pi-roam plugin install https://github.com/andornaut/pi-roam-plugin-settings` | [GitHub](https://github.com/andornaut/pi-roam-plugin-settings) |

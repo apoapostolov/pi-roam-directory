@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (957 community Pi Roam plugins across 957 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (958 community Pi Roam plugins across 958 public repositories and packages)
 
 ## Contents
 
@@ -34,7 +34,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-957 verified community plugins across 957 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+958 verified community plugins across 958 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -58,7 +58,7 @@ Each category has its own page with the A–Z plugin table:
 | Automation & Scheduling | 31 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
 | Themes & Appearance | 55 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
 | Inline Widgets, Visuals & Canvas | 29 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
-| UI Layout, Input & Accessibility | 42 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
+| UI Layout, Input & Accessibility | 43 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
 | Notes, Learning & Onboarding | 57 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
 | Quotas, Limits & Cost | 42 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
 | Telemetry, Speed & Host Monitors | 33 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
