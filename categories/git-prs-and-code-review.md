@@ -2,7 +2,7 @@
 
 # Git, PRs & Code Review
 
-_46 plugins_
+_47 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ _46 plugins_
 | **[Review](https://github.com/AfzalivE/pi-roam-plugins/tree/main/plugins/review)** `afzal.review`<br>v0.1.0 | Pi's Changes pane, forked: find, a file list that stays open, any base branch, commit and discard. | [Afzal Najam](https://github.com/AfzalivE) | `pi-roam plugin install "$PWD/plugins/review"  # from clone` | [GitHub](https://github.com/AfzalivE/pi-roam-plugins/tree/main/plugins/review) |
 | **[Review](https://github.com/idle-builders/pi-roam-review)** `idle.review`<br>v0.1.0 | Shared review board for T3 agents | [idle.builders](https://github.com/idle-builders) | `pi-roam plugin install git:github.com/idle-builders/pi-roam-review` | [GitHub](https://github.com/idle-builders/pi-roam-review) |
 | **[Side-by-side edits](https://github.com/vantuh/pi-roam-plugins/tree/main/side-diff)** `diff.side-by-side`<br>v0.1.0 | Shows an edit's Changes in the steps view side by side: the old lines on the left, the new on the right. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/side-diff` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/side-diff) |
+| **[Treefirst](https://github.com/domvox/treefirst)** `domko.worktrees`<br>v0.4.0 | With the project switch on, blocks agent file changes until the session has its own Git worktree. Flags files changed on two branches and asks before it pushes or opens a pull request. | [domvox](https://github.com/domvox) | `pi-roam plugin install https://github.com/domvox/treefirst` | [GitHub](https://github.com/domvox/treefirst) · [Demo](https://github.com/domvox/treefirst/releases/download/v0.4.0/treefirst-x.mp4) |
 | **[Turn review](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/turn-review)** `jl.turn-review`<br>v0.4.0 | Under each finished answer: how many lines its turn changed and how many tools it called. A press opens a card above the message box with all of the turn's diffs, or its tool calls, scripts' own calls included. | [LJimmy9](https://github.com/LJimmy9) | `pi-roam plugin install https://github.com/LJimmy9/agent-extensions` | [GitHub](https://github.com/LJimmy9/agent-extensions/tree/main/pi-roam/turn-review) |
 | **[Verdicts](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-verdicts)** `ram4.verdicts`<br>v0.1.1 | Puts the verdict of a collie's verifier on GitHub as a check, by a GitHub App of your own, so a repository can refuse to merge what nobody verified. | [Ramiro Carnicer Souble](https://github.com/ram4-dev) | `pi-roam plugin install "$PWD/plugins/pi-verdicts"  # from clone` | [GitHub](https://github.com/ram4-dev/rstack-pi-roam-plugins/tree/main/plugins/pi-verdicts) |
 | **[Worktrees](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/worktrees)** `atlas.worktrees`<br>v0.1.1 | Each new session of a project gets its own git worktree and branch, on the machine the project lives on. | [Pepijn Senders](https://github.com/PepijnSenders) | `pi-roam plugin install git:github.com/PepijnSenders/pi-roam-plugins@v0.5.0 --yes` | [GitHub](https://github.com/PepijnSenders/pi-roam-plugins/tree/main/worktrees) |

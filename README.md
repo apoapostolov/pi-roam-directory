@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (949 community Pi Roam plugins across 949 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (950 community Pi Roam plugins across 950 public repositories and packages)
 
 ## Contents
 
@@ -34,7 +34,7 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-949 verified community plugins across 949 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+950 verified community plugins across 950 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
@@ -44,7 +44,7 @@ Each category has its own page with the A–Z plugin table:
 | Sandboxes & Machines | 30 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
 | Cloud & Subscription Providers | 38 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
 | Local Models, Routers & Model Pickers | 36 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
-| Git, PRs & Code Review | 46 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
+| Git, PRs & Code Review | 47 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
 | Editors, Terminals & Dev Tools | 55 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
 | Context, Compaction & Memory | 35 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
 | Chat Editing, Branching & Quotes | 46 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |

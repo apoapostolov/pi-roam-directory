@@ -8302,6 +8302,20 @@
     "notes": "v0.1.0. Requires pi.vcs, pi.git."
   },
   {
+    "id": "domko.worktrees",
+    "name": "Treefirst",
+    "scope": "pi-roam",
+    "category": "Git, PRs & Code Review",
+    "description": "With the project switch on, blocks agent file changes until the session has its own Git worktree. Flags files changed on two branches and asks before it pushes or opens a pull request.",
+    "repo_url": "https://github.com/domvox/treefirst",
+    "demo_url": "https://github.com/domvox/treefirst/releases/download/v0.4.0/treefirst-x.mp4",
+    "install_cmd": "pi-roam plugin install https://github.com/domvox/treefirst",
+    "author_name": "domvox",
+    "author_github": "https://github.com/domvox",
+    "verified_source": "GitHub plugin.json manifest domvox/treefirst/worktrees/plugin.json (branch main); checked 2026-12-27",
+    "notes": "v0.4.0. Fork of atlas.worktrees by Pepijn Senders (MIT); shown in Pi as Worktrees. Remove atlas.worktrees first. Needs Pi Roam 1.12.0, macOS or Linux, Git 2.33+ and npm on the PATH to install from the address. Pull requests need gh for github.com or tea for Forgejo, signed in. Off by default in each project. Not a security sandbox."
+  },
+  {
     "id": "ram4.verdicts",
     "name": "Verdicts",
     "scope": "pi-roam",
