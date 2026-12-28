@@ -2,7 +2,7 @@
 
 # Fun & Games
 
-_6 plugins_
+_7 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -11,4 +11,5 @@ _6 plugins_
 | **[Dino](https://github.com/ram4-dev/dino-ranking)** `ram4.dino`<br>v0.1.0 | Dino runner game with a public shared ranking, playable inside Pi Roam. | [Ramiro Carnicer Souble](https://github.com/ram4-dev) | `pi-roam plugin install https://github.com/ram4-dev/dino-ranking.git` | [GitHub](https://github.com/ram4-dev/dino-ranking) · [Demo](https://ram4-dev.github.io/dino-ranking/) |
 | **[DotJam](https://github.com/doitian/pi-roam-plugins/tree/main/plugins/pi-dotjam)** `ian.dotjam`<br>v0.1.0 | Draw together on a 52 × 16 pixel board mirrored to a Ulanzi TC002. | [ian](https://github.com/doitian) | `pi-roam plugin install "$PWD/plugins/pi-dotjam"  # from clone` | [GitHub](https://github.com/doitian/pi-roam-plugins/tree/main/plugins/pi-dotjam) |
 | **[Game lab](https://github.com/badlogic/pi-gamelab)** `demo.gamelab`<br>v0.1.0 | Children talk to a robot to make games. Parents can follow the conversation and manage the games. | [Mario Zechner](https://github.com/badlogic) | `pi-roam plugin install https://github.com/badlogic/pi-gamelab` | [GitHub](https://github.com/badlogic/pi-gamelab) |
+| **[Pets](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/pets)** `pedroklein.pets`<br>v0.3.0 | A small pet lives in your sidebar, brings you the questions your agents ask, and does its own thing meanwhile. Describe any creature or thing and an agent draws it. | [PedroKlein](https://github.com/PedroKlein) | `pi-roam plugin install "$PWD/plugins/pets"  # from clone` | [GitHub](https://github.com/PedroKlein/pi-roam-plugins/tree/main/plugins/pets) |
 | **[Tailscale Roam](https://github.com/jpj73ak/tailscale-roam)** `tailscale.roam`<br>v0.2.5 | Tailscale, tailcat, OpenTunnel and self-hosted NetBird access for this Pi: serve over the tailnet's MagicDNS hostname, a dead-man's-switch funnel for guests, a tailcat bridge, an OpenTunnel public door with per-link addresses, a self-hosted NetBird network with setup keys, people & who's who, a link ledger, recovery sign-in links, and scannable QR codes. | [jpj73ak](https://github.com/jpj73ak) | `pi-roam plugin install git:github.com/jpj73ak/tailscale-roam` | [GitHub](https://github.com/jpj73ak/tailscale-roam) |

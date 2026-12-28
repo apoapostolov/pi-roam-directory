@@ -2,7 +2,7 @@
 
 A hand-verified, categorized directory of plugins and apps for **Pi Roam**, Earendil's open-source agent workspace.
 
-- Catalog data: [`data/plugins.json`](data/plugins.json) (1034 community Pi Roam plugins across 468 public repositories and packages)
+- Catalog data: [`data/plugins.json`](data/plugins.json) (1343 community Pi Roam plugins across 568 public repositories and packages)
 - Searchable web catalog: [exomoon0.github.io/pi-roam-directory](https://exomoon0.github.io/pi-roam-directory/)
 
 ## Contents
@@ -35,36 +35,36 @@ You can also install from the UI: **Plugins > Add plugin**, paste the source (np
 
 ## Community Pi Roam plugins and apps
 
-1034 verified community plugins across 468 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
+1343 verified community plugins across 568 repositories and packages, grouped by category. Every row is backed by a real `plugin.json` manifest in the linked public repository; the full description, requirements, manifest path and verification source are in [`data/plugins.json`](data/plugins.json). Versions come from each `plugin.json`.
 
 Each category has its own page with the A–Z plugin table:
 
 | Category | Plugins | Browse |
 |---|---:|---|
-| Approvals, Secrets & Sign-in | 41 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
-| Sandboxes & Machines | 34 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
-| Cloud & Subscription Providers | 38 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
-| Local Models, Routers & Model Pickers | 40 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
-| Git, PRs & Code Review | 51 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
-| Editors, Terminals & Dev Tools | 57 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
-| Context, Compaction & Memory | 42 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
-| Chat Editing, Branching & Quotes | 49 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
-| Multi-Agent, Swarms & Orchestration | 45 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
-| Plans, Tasks, Skills & MCP | 32 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
-| Session Sidebar, Projects & Naming | 66 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
-| Inbox, Boards & Notifications | 28 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
-| Messaging & Collaboration | 54 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
-| Search, Web & Browsing | 49 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
-| Voice, Dictation & Media | 44 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
-| Automation & Scheduling | 31 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
-| Themes & Appearance | 63 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
-| Inline Widgets, Visuals & Canvas | 29 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
-| UI Layout, Input & Accessibility | 45 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
-| Notes, Learning & Onboarding | 57 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
-| Quotas, Limits & Cost | 48 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
-| Telemetry, Speed & Host Monitors | 34 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
-| Remote Access & Host Utilities | 51 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
-| Fun & Games | 6 | [fun-and-games.md](categories/fun-and-games.md) |
+| Approvals, Secrets & Sign-in | 55 | [approvals-secrets-and-sign-in.md](categories/approvals-secrets-and-sign-in.md) |
+| Sandboxes & Machines | 38 | [sandboxes-and-machines.md](categories/sandboxes-and-machines.md) |
+| Cloud & Subscription Providers | 54 | [cloud-and-subscription-providers.md](categories/cloud-and-subscription-providers.md) |
+| Local Models, Routers & Model Pickers | 50 | [local-models-routers-and-model-pickers.md](categories/local-models-routers-and-model-pickers.md) |
+| Git, PRs & Code Review | 71 | [git-prs-and-code-review.md](categories/git-prs-and-code-review.md) |
+| Editors, Terminals & Dev Tools | 78 | [editors-terminals-and-dev-tools.md](categories/editors-terminals-and-dev-tools.md) |
+| Context, Compaction & Memory | 52 | [context-compaction-and-memory.md](categories/context-compaction-and-memory.md) |
+| Chat Editing, Branching & Quotes | 69 | [chat-editing-branching-and-quotes.md](categories/chat-editing-branching-and-quotes.md) |
+| Multi-Agent, Swarms & Orchestration | 62 | [multi-agent-swarms-and-orchestration.md](categories/multi-agent-swarms-and-orchestration.md) |
+| Plans, Tasks, Skills & MCP | 49 | [plans-tasks-skills-and-mcp.md](categories/plans-tasks-skills-and-mcp.md) |
+| Session Sidebar, Projects & Naming | 106 | [session-sidebar-projects-and-naming.md](categories/session-sidebar-projects-and-naming.md) |
+| Inbox, Boards & Notifications | 35 | [inbox-boards-and-notifications.md](categories/inbox-boards-and-notifications.md) |
+| Messaging & Collaboration | 63 | [messaging-and-collaboration.md](categories/messaging-and-collaboration.md) |
+| Search, Web & Browsing | 62 | [search-web-and-browsing.md](categories/search-web-and-browsing.md) |
+| Voice, Dictation & Media | 71 | [voice-dictation-and-media.md](categories/voice-dictation-and-media.md) |
+| Automation & Scheduling | 37 | [automation-and-scheduling.md](categories/automation-and-scheduling.md) |
+| Themes & Appearance | 78 | [themes-and-appearance.md](categories/themes-and-appearance.md) |
+| Inline Widgets, Visuals & Canvas | 33 | [inline-widgets-visuals-and-canvas.md](categories/inline-widgets-visuals-and-canvas.md) |
+| UI Layout, Input & Accessibility | 49 | [ui-layout-input-and-accessibility.md](categories/ui-layout-input-and-accessibility.md) |
+| Notes, Learning & Onboarding | 65 | [notes-learning-and-onboarding.md](categories/notes-learning-and-onboarding.md) |
+| Quotas, Limits & Cost | 61 | [quotas-limits-and-cost.md](categories/quotas-limits-and-cost.md) |
+| Telemetry, Speed & Host Monitors | 40 | [telemetry-speed-and-host-monitors.md](categories/telemetry-speed-and-host-monitors.md) |
+| Remote Access & Host Utilities | 58 | [remote-access-and-host-utilities.md](categories/remote-access-and-host-utilities.md) |
+| Fun & Games | 7 | [fun-and-games.md](categories/fun-and-games.md) |
 
 ## Requirement notes worth knowing
 
