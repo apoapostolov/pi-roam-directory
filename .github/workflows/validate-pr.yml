@@ -1,0 +1,56 @@
+name: Validate PR
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate plugins.json schema and duplicates
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          data = json.loads(Path("data/plugins.json").read_text(encoding="utf-8"))
+          plugins = data["plugins"]
+          required = [
+              "id", "name", "scope", "category", "description",
+              "repo_url", "demo_url", "install_cmd", "author_name",
+              "author_github", "verified_source", "notes",
+          ]
+          seen_ids = set()
+          for idx, p in enumerate(plugins):
+              missing = [k for k in required if k not in p]
+              if missing:
+                  raise SystemExit(f"Plugin index {idx} ({p.get('id')}) missing keys: {missing}")
+              pid = p["id"]
+              if not pid or not isinstance(pid, str):
+                  raise SystemExit(f"Plugin index {idx} has empty/non-string id")
+              if pid in seen_ids:
+                  raise SystemExit(f"Duplicate plugin id: {pid}")
+              seen_ids.add(pid)
+              if not str(p["repo_url"]).startswith("https://"):
+                  raise SystemExit(f"Plugin {pid} repo_url must start with https://")
+              for field in ("repo_url", "demo_url", "description", "notes", "verified_source"):
+                  val = str(p.get(field) or "").lower()
+                  if "x.com/" in val or "twitter.com/" in val:
+                      raise SystemExit(f"Plugin {pid} contains forbidden X/Twitter URL in {field}")
+          print(f"OK: {len(plugins)} plugins validated (0 duplicates, 0 missing fields).")
+          PY
+
+      - name: Verify generated docs match data/plugins.json
+        run: python3 scripts/render_docs.py --check
