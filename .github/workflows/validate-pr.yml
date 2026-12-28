@@ -26,7 +26,7 @@ jobs:
           from pathlib import Path
 
           data = json.loads(Path("data/plugins.json").read_text(encoding="utf-8"))
-          plugins = data["plugins"]
+          plugins = data["plugins"] if isinstance(data, dict) else data
           required = [
               "id", "name", "scope", "category", "description",
               "repo_url", "demo_url", "install_cmd", "author_name",
