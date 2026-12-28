@@ -2,7 +2,7 @@
 
 # Context, Compaction & Memory
 
-_35 plugins_
+_36 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@ _35 plugins_
 | **[Condensed Milk + VCC](https://github.com/kmlaborat/condensed-milk-pi-vcc)** `condensed-milk-pi.vcc`<br>v0.1.0 | Deterministic compaction, token compression and raw-history recall for Pi Roam's agents. | [kmlaborat.](https://github.com/kmlaborat) | `pi-roam plugin install https://github.com/kmlaborat/condensed-milk-pi-vcc` | [GitHub](https://github.com/kmlaborat/condensed-milk-pi-vcc) |
 | **[Context breakdown](https://github.com/vantuh/pi-roam-plugins/tree/main/context)** `vantuh.context`<br>v0.1.0 | Replaces the composer's context figure with one whose popover shows what the context holds: the model, how full the window is, and each system prompt section and tool with its size. | [Ivan](https://github.com/vantuh) | `pi-roam plugin install <checkout>/context` | [GitHub](https://github.com/vantuh/pi-roam-plugins/tree/main/context) |
 | **[Context control](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control)** `e4779.context-control`<br>v0.1.0 | Shows the model its own context usage and lets it curate its requests. | [Nick Ermakov](https://github.com/e4779) | `pi-roam plugin install <checkout>/packages/pi-roam-context-control` | [GitHub](https://github.com/e4779/pi-etc/tree/main/packages/pi-roam-context-control) |
+| **[Context Editor](https://github.com/jacobhausler/pi-roam-context-editor)** `local.context`<br>v0.3.0 | Let Pi Roam agents prune, summarize and restore their working context without rewriting the saved chat. | [Jacob Hausler](https://github.com/jacobhausler) | `pi-roam plugin install npm:pi-roam-context-editor` | [GitHub](https://github.com/jacobhausler/pi-roam-context-editor) |
 | **[Context extras](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/context-extras)** `local.context-extras`<br>v0.1.0 | Session-scoped pinned constraints injected into the agent prompt. | [Juan Benjumea](https://github.com/huaxel) | `pi-roam plugin install "$PWD/config/pi/plugins/context-extras"  # from clone` | [GitHub](https://github.com/huaxel/dotfiles/tree/main/config/pi/plugins/context-extras) |
 | **[Context Fold](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold)** `local.contextfold`<br>v0.7.0 | Fold old tool output out of model requests without changing the transcript. | [IliaFF](https://github.com/IliaFF) | `pi-roam plugin install ./plugins/context-fold  # from checkout of IliaFF/my_pi_roam` | [GitHub](https://github.com/IliaFF/my_pi_roam/tree/main/plugins/context-fold) |
 | **[Context Hub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/context-hub)** `context-hub`<br>v0.1.0 | Search projects, sessions and other plugin sources with @ Context. Preview and insert references into Pi or ACP drafts without sending them. | [Yash Jain](https://github.com/thelaggingway) | `pi-roam plugin install git:github.com/thelaggingway/pi-roam-plugins` | [GitHub](https://github.com/thelaggingway/pi-roam-plugins/tree/main/context-hub) |
