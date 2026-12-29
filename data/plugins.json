@@ -6332,14 +6332,14 @@
     "name": "Session tree",
     "scope": "pi-roam",
     "category": "Chat Editing, Branching & Quotes",
-    "description": "Browse, label and branch a session with /tree: a chat outline, a full tree with one column per branch, and filters for messages, labels and branch tips. Can bring a summary and the last answer verbatim to the new branch.",
+    "description": "Browse, label and branch a session with /tree: a chat outline, a full tree with each branch next to the entry it leaves, and filters for messages, labels and branch tips. Continue from any entry, or open it as a new session with its own copy of the folder. Can summarize the branch you leave.",
     "repo_url": "https://github.com/kanker2/pi-roam-session-navigation",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install git:github.com/kanker2/pi-roam-session-navigation",
     "author_name": "Kevin Oscar Arce Vera",
     "author_github": "https://github.com/kanker2",
     "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-session-navigation/plugin.json (branch main); checked 2026-12-28",
-    "notes": "v0.1.0. Fork of local.session-tree by Alexander01998 (MIT) with a different panel. Pi Roam 1.10+. Summaries use the session's model and may incur charges."
+    "notes": "v0.1.0. Fork of local.session-tree by Alexander01998 (MIT); tree layout and entry menu from PedroKlein/pi-roam-plugins (MIT). Pi Roam 1.10+. Summaries use the session's model and may incur charges."
   },
   {
     "id": "narumiruna.side-chat",
