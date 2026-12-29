@@ -2772,20 +2772,6 @@
     "notes": "v0.1.1. Requires pi.providers, pi.auth, pi.secrets."
   },
   {
-    "id": "session.alerts",
-    "name": "Alerts",
-    "scope": "pi-roam",
-    "category": "Git, PRs & Code Review",
-    "description": "Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed.",
-    "repo_url": "https://github.com/kanker2/pi-roam-alerts/tree/main/plugin",
-    "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/plugin\"  # from clone",
-    "author_name": "kanker2",
-    "author_github": "https://github.com/kanker2",
-    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-alerts/plugin/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in plugin/web.tsx; checked 2026-12-28",
-    "notes": "v0.1.0. Requires pi.harness, pi.preferences, pi.secrets, pi.sessions, pi.sign-in."
-  },
-  {
     "id": "david.auto-commit",
     "name": "Auto-commit",
     "scope": "pi-roam",
@@ -9630,6 +9616,20 @@
     "author_github": "https://github.com/MUJU",
     "verified_source": "GitHub plugin.json manifest (https://github.com/MUJU/pi-roam-quick-onboarding); checked 2026-12-28",
     "notes": "v0.1.0. Verified community Pi Roam plugin."
+  },
+  {
+    "id": "session.alerts",
+    "name": "Alerts",
+    "scope": "pi-roam",
+    "category": "Inbox, Boards & Notifications",
+    "description": "Web Push alerts on your phone and desktop when an agent needs you, fails or finishes, also with the page closed.",
+    "repo_url": "https://github.com/kanker2/pi-roam-alerts/tree/main/plugin",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install \"$PWD/plugin\"  # from clone",
+    "author_name": "kanker2",
+    "author_github": "https://github.com/kanker2",
+    "verified_source": "GitHub plugin.json manifest kanker2/pi-roam-alerts/plugin/plugin.json (branch main) plus @earendil-works/pi-roam/v1 import in plugin/web.tsx; checked 2026-12-28",
+    "notes": "v0.1.0. Requires pi.harness, pi.preferences, pi.secrets, pi.sessions, pi.sign-in."
   },
   {
     "id": "tenant.artifacts",
