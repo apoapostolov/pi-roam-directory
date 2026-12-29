@@ -217,11 +217,11 @@
     "description": "Visual, interactive blocks in replies: charts, tables, photos, checklists, forms and a calculator whose responses come back as the next message, with per-project switches for every block.",
     "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/genui",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/packages/genui\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-genui",
     "author_name": "apoapostolov",
     "author_github": "https://github.com/apoapostolov",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/genui); checked 2026-12-28",
-    "notes": "v1.1.1. Requires pi.sessions."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/genui) plus npm @apoapostolov/pi-roam-genui@1.1.3 tarball; checked 2026-12-28",
+    "notes": "v1.1.3. Requires pi.sessions. Verified via npm tarball."
   },
   {
     "id": "pedroklein.guard",
@@ -4606,6 +4606,20 @@
     "notes": "v0.1.7. Verified community Pi Roam plugin."
   },
   {
+    "id": "apo.service-manager",
+    "name": "Service Manager",
+    "scope": "pi-roam",
+    "category": "Editors, Terminals & Dev Tools",
+    "description": "Service Manager runs a project's web services and previews them in a Service artifact inside a session: a service file the project declares, a service artifact per service in the session's \"+\" dropdown that starts the service in a browser view, and a dropdown for multiple endpoints.",
+    "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/service-manager",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-service-manager",
+    "author_name": "apoapostolov",
+    "author_github": "https://github.com/apoapostolov",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/service-manager) plus npm @apoapostolov/pi-roam-service-manager@1.0.0 tarball; checked 2026-12-28",
+    "notes": "v1.0.0. Verified community Pi Roam plugin via npm tarball."
+  },
+  {
     "id": "edgardo.shell",
     "name": "Shell",
     "scope": "pi-roam",
@@ -6804,6 +6818,20 @@
     "notes": "v0.1.0. Background jobs on session machines with status, output and optional agent follow-up; from IliaFF personal plugin monorepo."
   },
   {
+    "id": "apo.conductor",
+    "name": "Conductor",
+    "scope": "pi-roam",
+    "category": "Multi-Agent, Swarms & Orchestration",
+    "description": "Conductor: durable, autonomous, multi-agent orchestration for Pi Roam: a persistent task graph in .conductor, bounded subagent delegation, transactional compaction with automatic reinjection, recovery and budgets.",
+    "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/conductor",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-conductor",
+    "author_name": "apoapostolov",
+    "author_github": "https://github.com/apoapostolov",
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/conductor) plus npm @apoapostolov/pi-roam-conductor@1.0.0 tarball; checked 2026-12-28",
+    "notes": "v1.0.0. Verified community Pi Roam plugin via npm tarball."
+  },
+  {
     "id": "contrarian",
     "name": "Contrarian",
     "scope": "pi-roam",
@@ -8044,10 +8072,10 @@
     "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/todo",
     "demo_url": null,
     "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-todo",
-    "author_name": "Apostol Apostolov",
+    "author_name": "apoapostolov",
     "author_github": "https://github.com/apoapostolov",
-    "verified_source": "npm @apoapostolov/pi-roam-todo@1.0.4 tarball package/plugin.json plus @earendil-works/pi-roam/v1 import in package/contract.ts (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/todo); checked 2026-12-28",
-    "notes": "v1.0.4. Verified community Pi Roam plugin via npm tarball."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/todo) plus npm @apoapostolov/pi-roam-todo@1.0.8 tarball; checked 2026-12-28",
+    "notes": "v1.0.8. Verified community Pi Roam plugin via npm tarball."
   },
   {
     "id": "dejan.todos",
@@ -10224,14 +10252,14 @@
     "name": "Ask & Next Steps",
     "scope": "pi-roam",
     "category": "Messaging & Collaboration",
-    "description": "Questions with choices, free-text answers, comments and handoffs; and clickable next steps under a reply, picked and sent as the next message.",
+    "description": "Ask questions with choices, typed answers, evidence and handoffs; vote, secret, consent, target, redline, grill, preference, prioritize and image pointing cards; next steps, artifact choices and a minimal Proceed approval row.",
     "repo_url": "https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/ask-next",
     "demo_url": null,
-    "install_cmd": "pi-roam plugin install \"$PWD/packages/ask-next\"  # from clone",
+    "install_cmd": "pi-roam plugin install npm:@apoapostolov/pi-roam-ask-next",
     "author_name": "apoapostolov",
     "author_github": "https://github.com/apoapostolov",
-    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/ask-next); checked 2026-12-28",
-    "notes": "v1.0.2. Verified community Pi Roam plugin."
+    "verified_source": "GitHub plugin.json manifest (https://github.com/apoapostolov/pi-roam-extensions/tree/main/packages/ask-next) plus npm @apoapostolov/pi-roam-ask-next@1.2.1 tarball; checked 2026-12-28",
+    "notes": "v1.2.1. Verified community Pi Roam plugin via npm tarball."
   },
   {
     "id": "estebanforge.askuserquestion",
