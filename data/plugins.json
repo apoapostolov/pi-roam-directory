@@ -14,6 +14,20 @@
     "notes": "v0.1.0. Requires jalco.kit, pi.secrets."
   },
   {
+    "id": "pi-roam-user-recovery",
+    "name": "Account recovery",
+    "scope": "pi-roam",
+    "category": "Approvals, Secrets & Sign-in",
+    "description": "Restore an existing account with a one-use link that expires in ten minutes. Every Pi owner can sign in as any non-owner without checking their external provider. Remote use requires direct HTTPS and excludes Radius relays.",
+    "repo_url": "https://github.com/Anbeeld/pi-roam-user-recovery",
+    "demo_url": null,
+    "install_cmd": "pi-roam plugin install git:github.com/Anbeeld/pi-roam-user-recovery@v1.0.0",
+    "author_name": "Anbeeld",
+    "author_github": "https://github.com/Anbeeld",
+    "verified_source": "Anbeeld/pi-roam-user-recovery plugin/plugin.json and @earendil-works/pi-roam/v1 imports in plugin/server.ts and plugin/web.tsx.",
+    "notes": "v1.0.0. MIT. Requires Pi Roam ^1.12.0. Keeps the original person ID, roles and existing sign-ins. Trust every owner with this access."
+  },
+  {
     "id": "artifacts",
     "name": "Artifacts",
     "scope": "pi-roam",

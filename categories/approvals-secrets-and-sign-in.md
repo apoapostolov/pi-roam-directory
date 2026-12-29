@@ -2,11 +2,12 @@
 
 # Approvals, Secrets & Sign-in
 
-_55 plugins_
+_56 plugins_
 
 | Plugin | What it does | Author | Install | Links |
 |---|---|---|---|---|
 | **[1Password](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/onepassword)** `jalco.onepassword`<br>v0.1.0 | Agents use what is in your 1Password without seeing it: they name an item, you allow it once, for the chat or always, and the value goes straight into their command. | [jal-co](https://github.com/jal-co) | `pi-roam plugin install "$PWD/plugins/onepassword"  # from clone` | [GitHub](https://github.com/jal-co/pi-roam-stuff/tree/main/plugins/onepassword) |
+| **[Account recovery](https://github.com/Anbeeld/pi-roam-user-recovery)** `pi-roam-user-recovery`<br>v1.0.0 | Restore an existing account with a one-use link that expires in ten minutes. Every Pi owner can sign in as any non-owner without checking their external provider. Remote use requires direct HTTPS and excludes Radius relays. | [Anbeeld](https://github.com/Anbeeld) | `pi-roam plugin install git:github.com/Anbeeld/pi-roam-user-recovery@v1.0.0` | [GitHub](https://github.com/Anbeeld/pi-roam-user-recovery) |
 | **[Artifacts](https://github.com/irfansofyana/my-pi-roam/tree/main/plugins/artifacts)** `artifacts`<br>v0.1.0 | Pages the agents make: opened beside the chat, edited in place, kept in the project, shared through the Pi's own sign-in. | [irfansofyana](https://github.com/irfansofyana) | `pi-roam plugin install "$PWD/plugins/artifacts"  # from clone` | [GitHub](https://github.com/irfansofyana/my-pi-roam/tree/main/plugins/artifacts) |
 | **[Authentik Edge Sign-In](https://github.com/jomcgi-org/homelab/tree/main/projects/roam/plugins/homelab-edgeauth)** `homelab.edgeauth`<br>v0.1.0 | Signs browsers in from Envoy Gateway Authentik headers and advertises the Pi's public hostname. | [jomcgi-org](https://github.com/jomcgi-org) | `pi-roam plugin install "$PWD/projects/roam/plugins/homelab-edgeauth"  # from clone` | [GitHub](https://github.com/jomcgi-org/homelab/tree/main/projects/roam/plugins/homelab-edgeauth) |
 | **[Bash approvals](https://github.com/badlogic/pi-roam-approvals)** `badlogic.approvals`<br>v0.1.0 | Asks a person before the agent runs a bash command your rules don't allow. | [Mario Zechner](https://github.com/badlogic) | `pi-roam plugin install https://github.com/badlogic/pi-roam-approvals` | [GitHub](https://github.com/badlogic/pi-roam-approvals) |
